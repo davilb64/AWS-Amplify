@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Play:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="aws_cloud_club_unb_logo.jfif">
+    <title>AWS Cloud Club UnB - MeetUp #05</title>
+    <style>
+        body {
+            font-family: "Play", sans-serif;
+            background-color: #F2F3F3;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            max-width: 400px;
+            width: 90%;
+        }
+
+        h1 {
+            color: #232F3E; 
+            margin-bottom: 10px;
+            font-size: 28px;
+        }
+
+        p {
+            color: #555555;
+            margin-bottom: 30px;
+            line-height: 1.5;
+        }
+
+        button {
+            background-color: #FF9900; 
+            color: white;
+            border: none;
+            padding: 14px 28px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.1s ease;
+        }
+
+        button:hover {
+            background-color: #e88b00;
+        }
+
+        button:active {
+            transform: scale(0.95);
+        }
+        
+        .image-container img{
+            width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="image-container">
+            <img src="https://www.skyarch.net/blog/wp-content/uploads/2022/02/Amplify.png" alt="AWS Amplify Logo">
+        </div>
+        
+        <h1>Olá, Mundo! ☁️</h1>
+        <p>Bem-vindos ao MeetUp #05. Esta página está rodando direto da nuvem.</p>
+        
+        <button onclick="apertaBotao()">Clique Aqui</button>
+    </div>
+
+    <script>
+        function apertaBotao() {
+            alert("Essa página foi hospedada em minutos usando o AWS Amplify!");
+        }
+    </script>
+
+</body>
+</html>
